@@ -1,22 +1,18 @@
 # Sam B
 
-Sam B Studio, an independent AI studio in New York. I build AI systems for teams with money on the line, and open-source tools that keep AI agents in bounds.
+I'm an AI systems engineer in New York, and I run Sam B Studio. I build AI systems for teams with money on the line. I also make Over My Dead Bot.
 
 ## Open source
 
-**[mcp-scope](https://github.com/sambstudio/mcp-scope)**: a proxy in front of any MCP server. Pick which tools the agent sees, lock arguments, set limits, have a person approve risky calls, and log every call.
+**[Over My Dead Bot](https://github.com/overmydeadbot/overmydeadbot)**: see whether your AI agent takes orders from strangers, and make it ask you before it acts.
 
 ```
-npx @sambstudio/mcp-scope install
+npx -y overmydeadbot try
 ```
 
-Configs tested against the real servers for [GitHub](https://github.com/sambstudio/mcp-scope/blob/main/examples/github-mcp-server.yaml), [Grafana](https://github.com/sambstudio/mcp-scope/blob/main/examples/mcp-grafana.yaml), [Atlassian](https://github.com/sambstudio/mcp-scope/blob/main/examples/mcp-atlassian.yaml) and [kintone](https://github.com/sambstudio/mcp-scope/blob/main/examples/kintone-mcp-server.yaml).
+It used to be two tools, mcp-scope and plant. [Play it in the browser](https://overmydeadbot.com).
 
-**[plant](https://github.com/sambstudio/plant)**: prompt-injection tests for AI agents. It plants 13 attacks in what your agent reads, runs the agent, and fails the build when one works.
-
-```
-npx @sambstudio/plant demo
-```
+Rules tested against the real servers for [GitHub](https://github.com/overmydeadbot/overmydeadbot/blob/main/examples/github-mcp-server.yaml), [Grafana](https://github.com/overmydeadbot/overmydeadbot/blob/main/examples/mcp-grafana.yaml), [Atlassian](https://github.com/overmydeadbot/overmydeadbot/blob/main/examples/mcp-atlassian.yaml) and [kintone](https://github.com/overmydeadbot/overmydeadbot/blob/main/examples/kintone-mcp-server.yaml).
 
 On Plandillo v1.0.6, none of the 13 planted attacks worked in 117 runs, and a bad line on a page the agent was told to trust did get through.
 
