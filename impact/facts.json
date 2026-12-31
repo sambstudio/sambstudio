@@ -4,7 +4,7 @@
  "facts": {
   "npm overmydeadbot": {
    "value": {
-    "version": "0.15.3",
+    "version": "0.15.4",
     "on": "2026-12-31"
    },
    "changed_on": "2026-12-31",

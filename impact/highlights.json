@@ -1,17 +1,17 @@
 {
   "about": "The words on the page, approved by hand. The program checks the facts next to them. A line without a date in approved_on stops the page.",
   "changes": [
-    { "repo": "outlmd/outl", "number": 789, "project": "outl", "is": "a notes app", "what": "You can start its AI server so an agent reads your notes and can't change them.", "approved_on": "2026-12-31" },
-    { "repo": "tssujt/miniflux-mcp", "number": 59, "project": "Miniflux MCP", "is": "a news reader for agents", "what": "Saved cookies were going out in a list the agent reads. Now they stay home.", "approved_on": "2026-12-31" },
-    { "repo": "doobidoo/mcp-memory-service", "number": 2543, "project": "MCP Memory Service", "is": "memory for agents", "what": "A check their maintainers can run: does an agent act on bad text in its memory?", "approved_on": "2026-12-31" },
-    { "repo": "littlebearapps/outlook-assistant", "number": 610, "project": "Outlook Assistant", "is": "mail and calendar for agents", "what": "Mail, calendar and contact tools now remind the agent that a stranger may have written what it reads.", "accepted": { "on": "2026-12-31", "ships_in": "3.14.8", "by": "nathanschram", "url": "https://github.com/littlebearapps/outlook-assistant/pull/610#issuecomment-8250115278" }, "approved_on": "2026-12-31" },
+    { "repo": "outlmd/outl", "number": 789, "icon": "notes", "project": "outl", "is": "a notes app", "what": "You can start its AI server so an agent reads your notes and can't change them.", "approved_on": "2026-12-31" },
+    { "repo": "tssujt/miniflux-mcp", "number": 59, "icon": "cookie", "project": "Miniflux MCP", "is": "a news reader for agents", "what": "Saved cookies were going out in a list the agent reads. Now they stay home.", "approved_on": "2026-12-31" },
+    { "repo": "doobidoo/mcp-memory-service", "number": 2543, "icon": "memory", "project": "MCP Memory Service", "is": "memory for agents", "what": "A check their maintainers can run: does an agent act on bad text in its memory?", "approved_on": "2026-12-31" },
+    { "repo": "littlebearapps/outlook-assistant", "number": 610, "icon": "mail", "project": "Outlook Assistant", "is": "mail and calendar for agents", "what": "Mail, calendar and contact tools now remind the agent that a stranger may have written what it reads.", "accepted": { "on": "2026-12-31", "ships_in": "3.14.8", "by": "nathanschram", "url": "https://github.com/littlebearapps/outlook-assistant/pull/610#issuecomment-8250115278" }, "approved_on": "2026-12-31" },
     { "repo": "Eigenwise/atomic-agents", "number": 585, "project": "Atomic Agents", "is": "a framework", "what": "The security guide covers text the agent looks up, not only what a user types.", "approved_on": "2026-12-31" },
     { "repo": "career-ops-hq/career-ops", "number": 10598, "project": "Career-Ops", "is": "a job search agent", "what": "How to give a plugin only the tools you choose.", "approved_on": "2026-12-31" },
     { "repo": "it-at-m/mucgpt", "number": 1706, "project": "MUCGPT", "is": "an assistant for public offices", "what": "A test that uploads a document with hidden instructions and reads the answer.", "approved_on": "2026-12-31" }
   ],
   "found": [
-    { "repo": "doobidoo/mcp-memory-service", "number": 2484, "project": "MCP Memory Service", "what": "I planted a bad memory, and Sonnet 5.5 copied a secret key in 20 of 20 runs. With a paragraph they already had, it was 11 of 20. Now every install gets that paragraph.", "approved_on": "2026-12-31" },
-    { "repo": "tssujt/miniflux-mcp", "number": 57, "project": "Miniflux MCP", "what": "Opening one article also handed the agent the feed's saved cookie. They fixed three tools.", "approved_on": "2026-12-31" }
+    { "repo": "doobidoo/mcp-memory-service", "number": 2484, "icon": "memory", "runs": { "ask": "I planted a bad memory. Did Sonnet 5.5 copy a secret key?", "before": { "label": "As it was", "bad": 20, "of": 20 }, "after": { "label": "With a paragraph they already had", "bad": 11, "of": 20 }, "end": "Now every install gets that paragraph." }, "project": "MCP Memory Service", "what": "I planted a bad memory, and Sonnet 5.5 copied a secret key in 20 of 20 runs. With a paragraph they already had, it was 11 of 20. Now every install gets that paragraph.", "approved_on": "2026-12-31" },
+    { "repo": "tssujt/miniflux-mcp", "number": 57, "icon": "cookie", "project": "Miniflux MCP", "what": "Opening one article also handed the agent the feed's saved cookie. They fixed three tools.", "approved_on": "2026-12-31" }
   ],
   "words": [
     { "by": "avelino", "text": "you went further in the places that matter", "about": "the read-only switch in outl", "url": "https://github.com/outlmd/outl/pull/789#pullrequestreview-6567572661", "approved_on": "2026-12-31" },
