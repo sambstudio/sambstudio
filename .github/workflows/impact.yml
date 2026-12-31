@@ -1,0 +1,24 @@
+name: impact
+# Once a day: read the public facts, redraw the page, and save it only if something changed. "Run workflow" does it now.
+on:
+  schedule:
+    - cron: "23 11 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write # to save the page in this repo, nothing else
+concurrency: impact
+jobs:
+  impact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: node impact/run.mjs studio
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Save it if something changed
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then echo "Nothing changed, nothing saved."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -m "Facts changed" && git push

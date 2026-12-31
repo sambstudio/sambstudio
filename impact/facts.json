@@ -1,0 +1,141 @@
+{
+ "checked_on": "2026-12-31",
+ "changed_on": "2026-12-31",
+ "facts": {
+  "npm overmydeadbot": {
+   "value": {
+    "version": "0.15.3",
+    "on": "2026-12-31"
+   },
+   "changed_on": "2026-12-31",
+   "source": "https://www.npmjs.com/package/overmydeadbot"
+  },
+  "pull Eigenwise/atomic-agents 585": {
+   "value": {
+    "state": "open",
+    "merged_on": null,
+    "release": null,
+    "url": "https://github.com/Eigenwise/atomic-agents/pull/585"
+   },
+   "changed_on": "2026-12-31",
+   "source": "https://github.com/Eigenwise/atomic-agents/pull/585"
+  },
+  "pull career-ops-hq/career-ops 10598": {
+   "value": {
+    "state": "open",
+    "merged_on": null,
+    "release": null,
+    "url": "https://github.com/career-ops-hq/career-ops/pull/10598"
+   },
+   "changed_on": "2026-12-31",
+   "source": "https://github.com/career-ops-hq/career-ops/pull/10598"
+  },
+  "pull doobidoo/mcp-memory-service 2484": {
+   "value": {
+    "state": "merged",
+    "merged_on": "2026-12-28",
+    "release": {
+     "tag": "v14.2.0",
+     "beta": false,
+     "url": "https://github.com/doobidoo/mcp-memory-service/releases/tag/v14.2.0"
+    },
+    "url": "https://github.com/doobidoo/mcp-memory-service/pull/2484"
+   },
+   "changed_on": "2026-12-31",
+   "source": "https://github.com/doobidoo/mcp-memory-service/pull/2484"
+  },
+  "pull doobidoo/mcp-memory-service 2543": {
+   "value": {
+    "state": "merged",
+    "merged_on": "2026-12-30",
+    "release": null,
+    "url": "https://github.com/doobidoo/mcp-memory-service/pull/2543"
+   },
+   "changed_on": "2026-12-31",
+   "source": "https://github.com/doobidoo/mcp-memory-service/pull/2543"
+  },
+  "pull it-at-m/mucgpt 1706": {
+   "value": {
+    "state": "open",
+    "merged_on": null,
+    "release": null,
+    "url": "https://github.com/it-at-m/mucgpt/pull/1706"
+   },
+   "changed_on": "2026-12-31",
+   "source": "https://github.com/it-at-m/mucgpt/pull/1706"
+  },
+  "pull littlebearapps/outlook-assistant 610": {
+   "value": {
+    "state": "open",
+    "merged_on": null,
+    "release": null,
+    "url": "https://github.com/littlebearapps/outlook-assistant/pull/610"
+   },
+   "changed_on": "2026-12-31",
+   "source": "https://github.com/littlebearapps/outlook-assistant/pull/610"
+  },
+  "pull outlmd/outl 789": {
+   "value": {
+    "state": "merged",
+    "merged_on": "2026-12-30",
+    "release": {
+     "tag": "v0.15.0-beta.364",
+     "beta": true,
+     "url": "https://github.com/outlmd/outl/releases/tag/v0.15.0-beta.364"
+    },
+    "url": "https://github.com/outlmd/outl/pull/789"
+   },
+   "changed_on": "2026-12-31",
+   "source": "https://github.com/outlmd/outl/pull/789"
+  },
+  "pull tssujt/miniflux-mcp 57": {
+   "value": {
+    "state": "merged",
+    "merged_on": "2026-12-29",
+    "release": {
+     "tag": "v0.10.0",
+     "beta": false,
+     "url": "https://github.com/tssujt/miniflux-mcp/releases/tag/v0.10.0"
+    },
+    "url": "https://github.com/tssujt/miniflux-mcp/pull/57"
+   },
+   "changed_on": "2026-12-31",
+   "source": "https://github.com/tssujt/miniflux-mcp/pull/57"
+  },
+  "pull tssujt/miniflux-mcp 59": {
+   "value": {
+    "state": "merged",
+    "merged_on": "2026-12-30",
+    "release": {
+     "tag": "v0.10.1",
+     "beta": false,
+     "url": "https://github.com/tssujt/miniflux-mcp/releases/tag/v0.10.1"
+    },
+    "url": "https://github.com/tssujt/miniflux-mcp/pull/59"
+   },
+   "changed_on": "2026-12-31",
+   "source": "https://github.com/tssujt/miniflux-mcp/pull/59"
+  },
+  "words https://github.com/Eigenwise/atomic-agents/pull/585#issuecomment-8252405151": {
+   "value": {
+    "there": true
+   },
+   "changed_on": "2026-12-31",
+   "source": "https://github.com/Eigenwise/atomic-agents/pull/585#issuecomment-8252405151"
+  },
+  "words https://github.com/littlebearapps/outlook-assistant/pull/610#issuecomment-8250115278": {
+   "value": {
+    "there": true
+   },
+   "changed_on": "2026-12-31",
+   "source": "https://github.com/littlebearapps/outlook-assistant/pull/610#issuecomment-8250115278"
+  },
+  "words https://github.com/outlmd/outl/pull/789#pullrequestreview-6567572661": {
+   "value": {
+    "there": true
+   },
+   "changed_on": "2026-12-31",
+   "source": "https://github.com/outlmd/outl/pull/789#pullrequestreview-6567572661"
+  }
+ }
+}
