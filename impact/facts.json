@@ -1,6 +1,6 @@
 {
- "checked_on": "2026-12-31",
- "changed_on": "2026-12-31",
+ "checked_on": "2027-01-01",
+ "changed_on": "2027-01-01",
  "facts": {
   "npm overmydeadbot": {
    "value": {
@@ -48,10 +48,14 @@
    "value": {
     "state": "merged",
     "merged_on": "2026-12-30",
-    "release": null,
+    "release": {
+     "tag": "v14.3.0",
+     "beta": false,
+     "url": "https://github.com/doobidoo/mcp-memory-service/releases/tag/v14.3.0"
+    },
     "url": "https://github.com/doobidoo/mcp-memory-service/pull/2543"
    },
-   "changed_on": "2026-12-31",
+   "changed_on": "2027-01-01",
    "source": "https://github.com/doobidoo/mcp-memory-service/pull/2543"
   },
   "pull it-at-m/mucgpt 1706": {
