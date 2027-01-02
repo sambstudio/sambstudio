@@ -1,6 +1,6 @@
 {
- "checked_on": "2027-01-01",
- "changed_on": "2027-01-01",
+ "checked_on": "2027-01-02",
+ "changed_on": "2027-01-02",
  "facts": {
   "npm overmydeadbot": {
    "value": {
@@ -70,12 +70,16 @@
   },
   "pull littlebearapps/outlook-assistant 610": {
    "value": {
-    "state": "open",
-    "merged_on": null,
-    "release": null,
+    "state": "merged",
+    "merged_on": "2027-01-02",
+    "release": {
+     "tag": "v3.14.8",
+     "beta": false,
+     "url": "https://github.com/littlebearapps/outlook-assistant/releases/tag/v3.14.8"
+    },
     "url": "https://github.com/littlebearapps/outlook-assistant/pull/610"
    },
-   "changed_on": "2026-12-31",
+   "changed_on": "2027-01-02",
    "source": "https://github.com/littlebearapps/outlook-assistant/pull/610"
   },
   "pull outlmd/outl 789": {

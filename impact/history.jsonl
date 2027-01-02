@@ -5,3 +5,4 @@
 {"on":"2026-12-31","changed":{"npm overmydeadbot":{"version":"0.16.0","on":"2026-12-31"}}}
 {"on":"2026-12-31","changed":{"npm overmydeadbot":{"version":"0.18.0","on":"2026-12-31"}}}
 {"on":"2027-01-01","changed":{"pull doobidoo/mcp-memory-service 2543":{"state":"merged","merged_on":"2026-12-30","release":{"tag":"v14.3.0","beta":false,"url":"https://github.com/doobidoo/mcp-memory-service/releases/tag/v14.3.0"},"url":"https://github.com/doobidoo/mcp-memory-service/pull/2543"}}}
+{"on":"2027-01-02","changed":{"pull littlebearapps/outlook-assistant 610":{"state":"merged","merged_on":"2027-01-02","release":{"tag":"v3.14.8","beta":false,"url":"https://github.com/littlebearapps/outlook-assistant/releases/tag/v3.14.8"},"url":"https://github.com/littlebearapps/outlook-assistant/pull/610"}}}
